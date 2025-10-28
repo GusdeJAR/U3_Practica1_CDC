@@ -1,0 +1,5 @@
+Librerías adicionales empleadas
+table_calendar: ^3.2.0
+Widget de calendario altamente personalizable y repleto de funciones para Flutter.
+intl: ^0.20.2
+Ofrece funciones de internacionalización y localización, incluyendo traducción de mensajes, plurales y géneros, formato y análisis de fechas y números, y texto bidireccional.
